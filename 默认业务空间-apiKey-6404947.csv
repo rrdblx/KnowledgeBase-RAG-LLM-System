@@ -1,0 +1,8 @@
+﻿id,6404947
+apiKey,sk-ws-H.ELMLXLP.BxwB.MEQCIG6nlB4nnBZsrV8SXm8hQDqakmHw_73PLBzrXdd7d5l3AiBkvCEKxpY5pl7GmUAobksFJqmolUcp-CLyejliPWIaSg
+apiHost,ws-93g44dwdg5a4mgov.cn-beijing.maas.aliyuncs.com
+openAiCompatible,https://ws-93g44dwdg5a4mgov.cn-beijing.maas.aliyuncs.com/compatible-mode/v1
+dashScope,https://ws-93g44dwdg5a4mgov.cn-beijing.maas.aliyuncs.com/api/v1
+description,
+workspaceName,默认业务空间
+workspaceId,ws-93g44dwdg5a4mgov
